@@ -1,7 +1,7 @@
 # Hi there! I'm Daniel 👋
 
 <div align="center">
-  <b>Student (M.Sc.) | Data Engineering & AI</b>
+  <b>Data & AI Engineer @ Schwarz Gruppe 🇩🇪</b>
 </div>
 
 <br/>
