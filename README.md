@@ -22,7 +22,7 @@
 
 <br/>
 
-I'm a Business Informatics student specializing in **Data Engineering & AI Application Development**, passionate about building robust, scalable data infrastructure and AI-driven applications that power intelligent decision-making.
+I'm a Data & AI Engineer specializing in **Data Engineering & AI Application Development**, passionate about building robust, scalable data systems and AI-driven applications that power intelligent decision-making.
 
 My interests span the entire data lifecycle - from ingesting and processing raw data to building machine learning & AI pipelines that deliver real-time insights.
 
