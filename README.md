@@ -28,39 +28,6 @@ My interests span the entire data lifecycle - from ingesting and processing raw 
 
 <br/>
 
-## 📚 Currently Learning
-
-<!-- Custom dark cards using HTML -->
-<div align="center">
-<table>
-<tr>
-<td width="300px" style="background-color: #0d1117; border: 1px solid #30363d; border-radius: 6px; padding: 16px;">
-
-<h3 align="left" style="color: #58a6ff;">dbt (Data Build Tool)</h3>
-
-Building modular SQL transformations for data warehousing
-
-</td>
-<td width="300px" style="background-color: #0d1117; border: 1px solid #30363d; border-radius: 6px; padding: 16px;">
-
-<h3 align="left" style="color: #58a6ff;">PySpark</h3>
-
-Data transformation & cleaning using Spark
-
-</td>
-<td width="300px" style="background-color: #0d1117; border: 1px solid #30363d; border-radius: 6px; padding: 16px;">
-
-<h3 align="left" style="color: #58a6ff;">Dimensional Data Modeling</h3>
-
-Designing data models optimized for analytics and BI
-
-</td>
-</tr>
-</table>
-</div>
-
-<br/>
-
 ## 🛠 Tech Stack
 
 #### Data Engineering
